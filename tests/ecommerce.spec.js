@@ -126,7 +126,7 @@ opens maximized. This helps if the browser doesn't automatically
     if (checkoutQuantity) {
       expect(Number.parseInt(checkoutQuantity, 10)).toBeGreaterThanOrEqual(1);
     }
-    console.log("I am inside ");
+
     await checkoutPage.completeCheckout();
 
     await orderConfirmationPage.waitForConfirmation();
