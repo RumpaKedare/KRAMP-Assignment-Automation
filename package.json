@@ -1,0 +1,26 @@
+{
+  "name": "RUMPA-KRAMP-ASSIGNMENT",
+  "version": "1.0.0",
+  "description": "Playwright E-Commerce automation framework using Page Object Model",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "automation",
+    "ecommerce",
+    "pom"
+  ],
+  "author": "Senior QA Automation Engineer",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "dotenv": "^16.4.7"
+  }
+}
